@@ -1,0 +1,6 @@
+{
+  "name": "Maids & Moore — Austin & Houston Residential & Commercial Cleaning",
+  "description": "Family-owned residential, deep, make-ready, and commercial cleaning across Austin and Houston since 2008. Backed by a 100% Satisfaction Guarantee.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
